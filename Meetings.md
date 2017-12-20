@@ -1,0 +1,1 @@
+Notes to meetings located on the [HOT Technical Working Group Google Drive folder](https://drive.google.com/drive/u/1/folders/0B9R6_KGwXUFBTU1DY0IyVXhkOEE).
