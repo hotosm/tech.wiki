@@ -5,7 +5,7 @@ Andrew Buck has been kindly helping keep the Mumble server running smoothly. Ple
 Below are a few steps that need to happen to fix: 
 
 1. Log onto IRC, Slack, or send an email to [sysadmin@hotosm.org](mailto:sysadmin@hotosm.org) and let them know you're having issues with your certificate. Include the username you were using.
-2. An administrator needs to clear your certificate from the server. This can be done via the Mumble app (not via the backend). 
+2. A Mumble administrator needs to clear your certificate from the server. This can be done via the Mumble app (not via the backend). 
 3. They will remove the existing certificate and then let you know this was completed.
 4. You should then be able to login now again with Mumble and you can re-register your username. 
 
