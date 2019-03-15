@@ -9,4 +9,4 @@ Below are a few steps that need to happen to fix:
 3. They will remove the existing certificate and then let you know this was completed.
 4. You should then be able to login now again with Mumble and you can re-register your username. 
 
-* If you previously had private room access, for example to the HOT Board Meeting room, then your access will be removed with the certificate is cleared. You will need to re-register your account before you can be granted private room access again. 
+If you previously had private room access, for example to the HOT Board Meeting room, then your access will be removed with the certificate is cleared. You will need to re-register your account before you can be granted private room access again.
