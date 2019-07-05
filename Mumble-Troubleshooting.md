@@ -1,3 +1,10 @@
+HOT runs [Mumble server](http://talk.hotosm.org) for meetings. Intended for HOT and OSM meetings and communication. Report any issues to sysadmin@hotosm.org.
+
+Server details: 
+* Address: talk.hotosm.org
+* Port: 64738
+* username: choose during login
+
 ## Tips for ensuring good audio
 
 ### Mobile apps
