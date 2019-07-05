@@ -1,3 +1,16 @@
+## Tips for ensuring good audio
+
+### Mobile apps
+
+For both the official iOS app and any android versions -- please go to Preferences/Settings before you login and configure Transmission to **Push-to-talk**.
+
+### Desktop 
+
+Use the Audio Wizard to set up your audio and configure Push-to-Talk. 
+
+More setup and information here: https://wiki.openstreetmap.org/wiki/Mumble
+
+## How to fix wrong certificate issue if you cannot login
 When using [HOT's Mumble server](http://talk.hotosm.org), you can register your username so that no other user can log in with that username. When you register, you create a certificate on your computer and can only use that computer to sign in with that username. When you switch or replace your computer, you may run into a wrong certificate issue that does not allow you to sign in with that username.
 
 Andrew Buck has been kindly helping keep the Mumble server running smoothly. Please contact him for any advanced questions.
